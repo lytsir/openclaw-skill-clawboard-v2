@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.pixel-font {
+  font-family: 'Press Start 2P', monospace;
+}
+
+.pixel-border {
+  border: 4px solid;
+  border-image: linear-gradient(45deg, #ffd700, #00ff88) 1;
+  image-rendering: pixelated;
+}
+
+.pixel-shadow {
+  box-shadow: 4px 4px 0px #ffd700, 8px 8px 0px rgba(255, 215, 0, 0.3);
+}
+
+@keyframes tai-chi-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.tai-chi-spin {
+  animation: tai-chi-spin 20s linear infinite;
+}
+
+@keyframes blink-yellow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+.blink-yellow {
+  animation: blink-yellow 1s ease-in-out infinite;
+}
+
+@keyframes flash-red {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.1); }
+}
+.flash-red {
+  animation: flash-red 0.5s ease-in-out infinite;
+}
+
+@keyframes cat-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+.cat-pulse {
+  animation: cat-pulse 3s ease-in-out infinite;
+}
+
+@keyframes dog-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+.dog-bounce {
+  animation: dog-bounce 2s ease-in-out infinite;
+}
+
+.pixel-image {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
