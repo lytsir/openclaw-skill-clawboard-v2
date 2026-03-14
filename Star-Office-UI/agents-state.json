@@ -1,0 +1,110 @@
+[
+  {
+    "agentId": "fang_xuanling",
+    "name": "房玄龄",
+    "isMain": true,
+    "state": "idle",
+    "detail": "中书省·战略官 - 思考国家大计",
+    "area": "breakroom",
+    "source": "local",
+    "joinKey": null,
+    "authStatus": "approved",
+    "role": "战略规划"
+  },
+  {
+    "agentId": "wei_zheng",
+    "name": "魏征",
+    "isMain": false,
+    "state": "idle",
+    "detail": "门下省·风控官 - 审核政令",
+    "area": "breakroom",
+    "source": "local",
+    "joinKey": null,
+    "authStatus": "approved",
+    "role": "风险控制"
+  },
+  {
+    "agentId": "du_ruhui",
+    "name": "杜如晦",
+    "isMain": false,
+    "state": "idle",
+    "detail": "尚书省·COO - 总揽政务",
+    "area": "breakroom",
+    "source": "local",
+    "joinKey": null,
+    "authStatus": "approved",
+    "role": "任务统筹"
+  },
+  {
+    "agentId": "song_jing",
+    "name": "宋璟",
+    "isMain": false,
+    "state": "idle",
+    "detail": "吏部·合作官 - 选拔人才",
+    "area": "breakroom",
+    "source": "local",
+    "joinKey": null,
+    "authStatus": "approved",
+    "role": "合作商单"
+  },
+  {
+    "agentId": "liu_yan",
+    "name": "刘晏",
+    "isMain": false,
+    "state": "idle",
+    "detail": "户部·财务官 - 掌管财政",
+    "area": "breakroom",
+    "source": "local",
+    "joinKey": null,
+    "authStatus": "approved",
+    "role": "财务变现"
+  },
+  {
+    "agentId": "zhang_yue",
+    "name": "张说",
+    "isMain": false,
+    "state": "idle",
+    "detail": "礼部·内容官 - 撰写诏书",
+    "area": "breakroom",
+    "source": "local",
+    "joinKey": null,
+    "authStatus": "approved",
+    "role": "内容创作"
+  },
+  {
+    "agentId": "li_jing",
+    "name": "李靖",
+    "isMain": false,
+    "state": "idle",
+    "detail": "兵部·增长官 - 开疆拓土",
+    "area": "breakroom",
+    "source": "local",
+    "joinKey": null,
+    "authStatus": "approved",
+    "role": "增长引流"
+  },
+  {
+    "agentId": "di_renjie",
+    "name": "狄仁杰",
+    "isMain": false,
+    "state": "idle",
+    "detail": "刑部·法务官 - 审理案件",
+    "area": "breakroom",
+    "source": "local",
+    "joinKey": null,
+    "authStatus": "approved",
+    "role": "合规审核"
+  },
+  {
+    "agentId": "yan_lide",
+    "name": "阎立德",
+    "isMain": false,
+    "state": "idle",
+    "detail": "工部·技术官 - 营造工程",
+    "area": "breakroom",
+    "source": "local",
+    "joinKey": null,
+    "authStatus": "approved",
+    "role": "技术自动化"
+  }
+]

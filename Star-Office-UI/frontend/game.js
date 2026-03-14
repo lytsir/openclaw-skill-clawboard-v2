@@ -203,11 +203,21 @@ let agents = {}; // agentId -> sprite/container
 let lastAgentsFetch = 0;
 const AGENTS_FETCH_INTERVAL = 2500;
 
-// agent 颜色配置
+// agent 颜色配置 - 三省六部9大官员
 const AGENT_COLORS = {
   star: 0xffd700,
   npc1: 0x00aaff,
   agent_nika: 0xff69b4,
+  // 三省六部官员颜色
+  fang_xuanling: 0x9b59b6,   // 房玄龄 - 紫色
+  wei_zheng: 0x27ae60,        // 魏征 - 绿色
+  du_ruhui: 0x8e44ad,         // 杜如晦 - 紫色
+  song_jing: 0xe74c3c,        // 宋璟 - 红色
+  liu_yan: 0xe67e22,          // 刘晏 - 橙色
+  zhang_yue: 0xc0392b,         // 张说 - 深红
+  li_jing: 0xbdc3c7,          // 李靖 - 银色
+  di_renjie: 0x16a085,        // 狄仁杰 - 青色
+  yan_lide: 0xd35400,          // 阎立德 - 棕色
   default: 0x94a3b8
 };
 
@@ -230,7 +240,8 @@ const AREA_POSITIONS = {
     { x: 700, y: 240 },
     { x: 600, y: 250 },
     { x: 650, y: 160 },
-    { x: 580, y: 200 }
+    { x: 580, y: 200 },
+    { x: 660, y: 230 }
   ],
   writing: [
     { x: 760, y: 320 },
@@ -240,7 +251,8 @@ const AREA_POSITIONS = {
     { x: 850, y: 340 },
     { x: 720, y: 300 },
     { x: 800, y: 370 },
-    { x: 750, y: 240 }
+    { x: 750, y: 240 },
+    { x: 780, y: 310 }
   ],
   error: [
     { x: 180, y: 260 },
@@ -250,7 +262,8 @@ const AREA_POSITIONS = {
     { x: 220, y: 270 },
     { x: 140, y: 250 },
     { x: 200, y: 210 },
-    { x: 260, y: 260 }
+    { x: 260, y: 260 },
+    { x: 190, y: 240 }
   ]
 };
 
